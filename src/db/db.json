@@ -1,0 +1,62 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Иван Петров",
+      "position": "Прораб",
+      "avatarUrl": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 2,
+      "name": "Алексей Смирнов",
+      "position": "Инженер-строитель",
+      "avatarUrl": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": 3,
+      "name": "Мария Кузнецова",
+      "position": "Архитектор",
+      "avatarUrl": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": 4,
+      "name": "Дмитрий Иванов",
+      "position": "Электрик",
+      "avatarUrl": "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      "id": 5,
+      "name": "Анна Сергеева",
+      "position": "Дизайнер",
+      "avatarUrl": "https://i.pravatar.cc/150?img=5"
+    }
+  ],
+  "activityTypes": [
+    {
+      "id": 1,
+      "name": "Строительно-монтажные работы",
+      "color": "#4CAF50"
+    },
+    {
+      "id": 2,
+      "name": "Электромонтаж",
+      "color": "2196F3"
+    },
+    {
+      "id": 3,
+      "name": "Отделочные работы",
+      "color": "FF9800"
+    },
+    {
+      "id": 4,
+      "name": "Проектирование",
+      "color": "9C27B0"
+    },
+    {
+      "id": 5,
+      "name": "Ландшафтные работы",
+      "color": "8BC34A"
+    }
+  ],
+  "schedule": []
+}
